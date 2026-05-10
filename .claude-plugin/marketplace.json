@@ -1,0 +1,90 @@
+{
+  "name": "antiguru-tools",
+  "owner": {
+    "name": "antiguru",
+    "url": "https://github.com/antiguru"
+  },
+  "plugins": [
+    {
+      "name": "pollard",
+      "source": {
+        "source": "github",
+        "repo": "antiguru/pollard"
+      },
+      "description": "MCP server that exposes Firefox-format performance profiles (samply, perf-imported) to Claude Code, plus skills for the canonical recording workflow and view-preset cookbook.",
+      "license": "MIT OR Apache-2.0",
+      "keywords": [
+        "profiling",
+        "mcp",
+        "samply",
+        "firefox-profiler",
+        "perf"
+      ]
+    },
+    {
+      "name": "binutils-mcp",
+      "source": {
+        "source": "github",
+        "repo": "antiguru/binutils-mcp"
+      },
+      "description": "MCP server exposing binutils-style binary inspection (nm, objdump, addr2line, readelf, size, strings, c++filt) plus DWARF symbolication to Claude Code, with a doctor skill for diagnosing the install.",
+      "license": "MIT OR Apache-2.0",
+      "keywords": [
+        "binutils",
+        "mcp",
+        "debugging",
+        "objdump",
+        "addr2line"
+      ]
+    },
+    {
+      "name": "timely-skill",
+      "source": {
+        "source": "github",
+        "repo": "antiguru/timely-skill",
+        "path": "skills/writing-timely-operators"
+      },
+      "description": "Skills for writing timely dataflow and differential dataflow operators.",
+      "license": "MIT OR Apache-2.0",
+      "keywords": [
+        "timely",
+        "dataflow",
+        "differential-dataflow",
+        "rust"
+      ]
+    },
+    {
+      "name": "differential-skill",
+      "source": {
+        "source": "github",
+        "repo": "antiguru/timely-skill",
+        "path": "skills/writing-differential-operators"
+      },
+      "description": "Skills for writing differential dataflow operators and working with columnar data.",
+      "license": "MIT OR Apache-2.0",
+      "keywords": [
+        "differential-dataflow",
+        "columnar",
+        "arrangement",
+        "trace",
+        "rust"
+      ]
+    },
+    {
+      "name": "columnar-skill",
+      "source": {
+        "source": "github",
+        "repo": "antiguru/timely-skill",
+        "path": "skills/using-columnar"
+      },
+      "description": "Skill for working with the columnar crate for struct-of-arrays data layout.",
+      "license": "MIT OR Apache-2.0",
+      "keywords": [
+        "columnar",
+        "struct-of-arrays",
+        "serialization",
+        "rust"
+      ]
+    }
+  ]
+}
